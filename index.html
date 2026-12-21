@@ -105,6 +105,11 @@ section{padding:80px 0}
 .tl{background:#fff;border-radius:20px;padding:28px 22px;border:1px solid rgba(201,162,75,.35);text-align:center}
 .tl .h{font-family:'Frank Ruhl Libre',serif;font-size:40px;font-weight:900;color:var(--gold)}
 .tl p{font-size:18px}
+.agenda{max-width:720px;margin:36px auto 0;display:grid;gap:14px;text-align:right}
+.ag{display:flex;gap:20px;align-items:flex-start;background:#fff;border-radius:18px;padding:20px 22px;border:1px solid rgba(201,162,75,.35)}
+.ag .h{font-family:'Frank Ruhl Libre',serif;font-size:28px;font-weight:900;color:var(--gold);min-width:78px;line-height:1.2}
+.ag h3{font-size:20px;color:var(--green);margin:2px 0 4px}
+.ag p{font-size:17px;color:var(--muted);margin:0}
 .where{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
 
 /* pricing */
@@ -285,11 +290,16 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
 <section class="light2">
   <div class="wrap center">
     <span class="eyebrow rv">איך ייראה הערב</span>
-    <h2 class="title rv">יום שני, 28.12.2026 · מרינה אשקלון</h2>
-    <div class="timeline">
-      <div class="tl rv"><div class="h">18:00</div><p>קבלת פנים<br>עם אוכל מפנק וקוקטיילים</p></div>
-      <div class="tl rv"><div class="h">19:00</div><p>תחילת הסדנה</p></div>
-      <div class="tl rv"><div class="h">22:00</div><p>סיום<br>ויוצאים עם כוח לשינוי</p></div>
+    <h2 class="title rv">מה מחכה לכם בסדנת האומץ לשנות?</h2>
+    <p class="lead rv">יום שני | 28.12.2026 | מרינה אשקלון</p>
+    <div class="agenda">
+      <div class="ag rv"><div class="h">18:00</div><div><h3>קבלת פנים וקוקטיילים</h3></div></div>
+      <div class="ag rv"><div class="h">18:30</div><div><h3>פתיחה והסיפור שלי</h3><p>ממורה לאנגלית לבעלת עסקים. אספר לכם על הרגע שבו הבנתי שיותר מפחיד אותי להישאר באותו מקום מאשר לנסות לשנות.</p></div></div>
+      <div class="ag rv"><div class="h">18:55</div><div><h3>מה באמת מניע אותנו?</h3><p>נכיר את ששת הצרכים האנושיים ונבין למה אנחנו חוזרים לאותן בחירות גם כשאנחנו אומרים לעצמנו שהפעם יהיה אחרת.</p></div></div>
+      <div class="ag rv"><div class="h">19:30</div><div><h3>מה זה עולה לכם להישאר במקום?</h3><p>בתרגיל עמוק ומונחה נעבוד על האמונה שעוצרת אתכם בדיוק כשאתם עומדים לעשות שינוי. תגלו כמה מקום היא כבר תפסה בחיים שלכם ומה נפתח כשמפסיקים לתת לה להחליט בשבילכם.</p></div></div>
+      <div class="ag rv"><div class="h">20:15</div><div><h3>הפסקה עם אוכל מפנק</h3></div></div>
+      <div class="ag rv"><div class="h">20:35</div><div><h3>בונים לוח חזון אישי</h3><p>מה הייתם רוצים לעצמכם אם לא הייתם עסוקים בלחשוב אם זה בכלל אפשרי? תתנו מקום גם לחלומות שבדרך כלל אתם מצנזרים ותבנו לוח חזון משלכם, שלב אחרי שלב.</p></div></div>
+      <div class="ag rv"><div class="h">22:00</div><div><h3>סיום</h3><p>תצאו עם לוח חזון שבניתם, החלטה ברורה לגבי השינוי שאתם רוצים לעשות ותאריך לצעד הראשון.</p></div></div>
     </div>
     <div class="where rv">
       <a class="btn ghost" id="cal" target="_blank" rel="noopener" href="#">🗓️ הוספה ליומן</a>
